@@ -1,1 +1,1 @@
-To setup and configure Docker in Ubuntu
+To setup and configure Jenkins in Ubuntu
